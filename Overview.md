@@ -62,10 +62,7 @@ docker push 815277721839.dkr.ecr.us-east-2.amazonaws.com/flowbase-api:{0}.{1}.{2
 Steps to do the deployment:
 - Verify image repo upload
 - Create new Task Definition revision using the new image
-- Unload the old API
-    - Update the current service and set it's Desired Count to 0.
-    - Delete the current service.
-- Create the new 'flowbase-api-service' using the new Task Definition revision.
+- Update 'flowbase-api-service' to use the new Task Definition revision.
 
 
 **Need to figure out how to automate this via the API.** 
