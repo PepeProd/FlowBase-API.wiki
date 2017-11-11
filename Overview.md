@@ -63,6 +63,8 @@ Steps to do the deployment:
 - Verify image repo upload
 - Create new Task Definition revision using the new image
 - Update 'flowbase-api-service' to use the new Task Definition revision.
-
+    - Set the old service's desired count to 0.
+    - Delete the old service.
+    - Create the new service using the new Task Definition revision.
 
 **Need to figure out how to automate this via the API.** 
